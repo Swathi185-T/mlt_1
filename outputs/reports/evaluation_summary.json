@@ -1,0 +1,36 @@
+{
+  "best_regression_model": "xgboost",
+  "best_regression_test_metrics_capped": {
+    "model": "xgboost",
+    "rmse": 13.6934243216743,
+    "mae": 9.977543601658354,
+    "r2": 0.8983014438802961,
+    "nasa_score_total": 862.7498557923429,
+    "nasa_score_mean": 3.3310805242947605
+  },
+  "best_regression_test_metrics_uncapped": {
+    "model": "xgboost",
+    "rmse": 26.402260703512336,
+    "mae": 17.390488203888236,
+    "r2": 0.758976099971671,
+    "nasa_score_total": 8238.702372827185,
+    "nasa_score_mean": 31.809661671147435
+  },
+  "best_classification_model": "xgboost",
+  "best_classification_threshold": 0.45,
+  "best_classification_test_metrics": {
+    "model": "xgboost",
+    "threshold": 0.45,
+    "accuracy": 0.9652509652509652,
+    "precision": 0.8714285714285714,
+    "recall": 1.0,
+    "f1": 0.9312977099236641,
+    "f2": 0.9713375796178344,
+    "roc_auc": 0.9984268918695148,
+    "pr_auc": 0.9951856231239913,
+    "tn": 189,
+    "fp": 9,
+    "fn": 0,
+    "tp": 61
+  }
+}

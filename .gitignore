@@ -1,0 +1,57 @@
+# Python & Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Testing & Notebooks
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Secrets & Local Config
+.env
+.env.local
+
+# Datasets (raw and generated)
+data/raw/*.txt
+data/raw/*.zip
+data/interim/*.parquet
+data/interim/*.csv
+data/interim/*.pkl
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.pkl
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Trained Model Binaries
+models/regression/*.joblib
+models/regression/*.pkl
+models/classification/*.joblib
+models/classification/*.pkl
+models/preprocessing/*.joblib
+models/preprocessing/*.pkl
+!models/regression/.gitkeep
+!models/classification/.gitkeep
+!models/preprocessing/.gitkeep
+
+# Generated Outputs
+outputs/figures/**/*.png
+outputs/figures/**/*.html
+outputs/predictions/*.csv
+outputs/predictions/*.parquet
+outputs/tables/*.csv
+outputs/reports/*.md
+
+# OS
+.DS_Store
+Thumbs.db

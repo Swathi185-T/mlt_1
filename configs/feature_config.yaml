@@ -1,0 +1,34 @@
+preprocessing:
+  constant_std_threshold: 1.0e-6
+  near_constant_std_threshold: 1.0e-3
+  near_constant_unique_count: 2
+  operating_conditions:
+    expected_count: 6
+    rounding_decimals:
+      setting_1: 0
+      setting_2: 2
+      setting_3: 0
+    min_regime_samples: 50
+  scaler: "standard" # "standard" or "minmax"
+  candidate_scalers:
+    - "standard"
+    - "minmax"
+
+feature_engineering:
+  rolling_windows: [5, 10, 30]
+  lag_steps: [1, 2, 3, 5]
+  delta_steps: [1, 5]
+  include_rolling_mean: true
+  include_rolling_std: true
+  include_rolling_slope: true
+  include_lags: true
+  include_deltas: true
+  include_cycle_feature: false # Never leak cycle directly unless tested explicitly; sensors + engineered features drive degradation
+
+feature_selection:
+  correlation_threshold: 0.95
+  mi_top_k: 45
+  rfe_n_features: 35
+  rfe_step: 25
+  pca_variance_ratio: 0.95
+  final_method: "rfe_after_corr" # Evaluated and verified inside CV folds

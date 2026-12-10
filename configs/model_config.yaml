@@ -1,0 +1,181 @@
+training:
+  random_seed: 42
+  n_jobs: 4
+  tune_hyperparameters: true
+  reuse_saved_tuning: true
+  tuning_cv_splits: 3
+  tuning_max_samples: 18000 # Subsample engines cleanly for expensive SVR/RFE/tuning if needed, keeping group integrity
+
+regression:
+  target: "RUL_capped"
+  raw_target: "RUL"
+  models:
+    ridge:
+      enabled: true
+      params:
+        alpha: 10.0
+      param_grid:
+        alpha: [0.1, 1.0, 10.0, 50.0, 100.0]
+    svr:
+      enabled: true
+      max_train_samples: 6000
+      params:
+        C: 10.0
+        epsilon: 2.0
+        kernel: "rbf"
+      param_grid:
+        C: [1.0, 10.0]
+        epsilon: [1.0, 2.0]
+    decision_tree:
+      enabled: true
+      params:
+        max_depth: 10
+        min_samples_leaf: 10
+      param_grid:
+        max_depth: [6, 10, 14]
+        min_samples_leaf: [10, 30]
+    random_forest:
+      enabled: true
+      params:
+        n_estimators: 150
+        max_depth: 14
+        min_samples_leaf: 5
+      param_grid:
+        n_estimators: [100]
+        max_depth: [10, 14]
+        min_samples_leaf: [5, 10]
+    extra_trees:
+      enabled: true
+      params:
+        n_estimators: 100
+        max_depth: 16
+        min_samples_leaf: 5
+    xgboost:
+      enabled: true
+      params:
+        n_estimators: 250
+        learning_rate: 0.05
+        max_depth: 5
+        subsample: 0.8
+        colsample_bytree: 0.8
+        reg_lambda: 1.0
+      param_grid:
+        n_estimators: [150, 250]
+        learning_rate: [0.05]
+        max_depth: [4, 6]
+    lightgbm:
+      enabled: true
+      params:
+        n_estimators: 250
+        learning_rate: 0.05
+        num_leaves: 31
+        subsample: 0.8
+        colsample_bytree: 0.8
+        reg_lambda: 1.0
+      param_grid:
+        n_estimators: [150, 250]
+        learning_rate: [0.05]
+        num_leaves: [20, 31]
+  stacking:
+    enabled: true
+    base_models: ["ridge", "random_forest", "xgboost", "lightgbm"]
+    meta_learner: "ridge"
+    meta_params:
+      alpha: 10.0
+    cv_splits: 3
+
+classification:
+  target: "failure_within_30_cycles"
+  default_threshold: 0.5
+  threshold_grid:
+    min: 0.10
+    max: 0.90
+    step: 0.05
+  threshold_objective: "f2_and_recall_balance"
+  min_target_recall: 0.85
+  models:
+    logistic_regression:
+      enabled: true
+      params:
+        C: 1.0
+        class_weight: "balanced"
+        max_iter: 1000
+      param_grid:
+        C: [0.1, 1.0, 10.0]
+    svc:
+      enabled: true
+      max_train_samples: 6000
+      params:
+        C: 1.0
+        kernel: "rbf"
+        class_weight: "balanced"
+        probability: true
+      param_grid:
+        C: [0.5, 1.0, 5.0]
+    decision_tree:
+      enabled: true
+      params:
+        max_depth: 8
+        min_samples_leaf: 15
+        class_weight: "balanced"
+      param_grid:
+        max_depth: [5, 8, 12]
+        min_samples_leaf: [10, 20]
+    random_forest:
+      enabled: true
+      params:
+        n_estimators: 150
+        max_depth: 12
+        min_samples_leaf: 5
+        class_weight: "balanced"
+      param_grid:
+        n_estimators: [100]
+        max_depth: [10, 14]
+        min_samples_leaf: [5, 10]
+    extra_trees:
+      enabled: true
+      params:
+        n_estimators: 100
+        max_depth: 14
+        min_samples_leaf: 5
+        class_weight: "balanced"
+    xgboost:
+      enabled: true
+      params:
+        n_estimators: 250
+        learning_rate: 0.05
+        max_depth: 5
+        subsample: 0.8
+        colsample_bytree: 0.8
+        use_scale_pos_weight: true
+      param_grid:
+        n_estimators: [150, 250]
+        learning_rate: [0.05]
+        max_depth: [4, 6]
+    lightgbm:
+      enabled: true
+      params:
+        n_estimators: 250
+        learning_rate: 0.05
+        num_leaves: 31
+        subsample: 0.8
+        colsample_bytree: 0.8
+        class_weight: "balanced"
+      param_grid:
+        n_estimators: [150, 250]
+        learning_rate: [0.05]
+        num_leaves: [20, 31]
+  stacking:
+    enabled: true
+    base_models: ["logistic_regression", "random_forest", "xgboost", "lightgbm"]
+    meta_learner: "logistic_regression"
+    meta_params:
+      C: 1.0
+      class_weight: "balanced"
+      max_iter: 1000
+    cv_splits: 3
+
+shap:
+  background_samples: 100
+  explain_samples: 300
+  top_features: 20

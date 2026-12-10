@@ -1,0 +1,165 @@
+{
+  "regression_model": "xgboost",
+  "regression_explainer": "TreeExplainer",
+  "regression_explained_samples": 259,
+  "classification_model": "xgboost",
+  "classification_explainer": "TreeExplainer",
+  "classification_explained_samples": 259,
+  "individual_example_unit_id": 7,
+  "top_10_regression_features": [
+    {
+      "feature": "sensor_4_roll_mean_10",
+      "mean_abs_shap": 10.526238441467285,
+      "sensor": "sensor_4",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_17_roll_mean_10",
+      "mean_abs_shap": 5.638132095336914,
+      "sensor": "sensor_17",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_2_roll_mean_10",
+      "mean_abs_shap": 5.078953742980957,
+      "sensor": "sensor_2",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_11_roll_slope_30",
+      "mean_abs_shap": 5.034278869628906,
+      "sensor": "sensor_11",
+      "family": "rolling_slope"
+    },
+    {
+      "feature": "sensor_3_roll_mean_10",
+      "mean_abs_shap": 3.4117515087127686,
+      "sensor": "sensor_3",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_15_roll_slope_30",
+      "mean_abs_shap": 3.128408432006836,
+      "sensor": "sensor_15",
+      "family": "rolling_slope"
+    },
+    {
+      "feature": "sensor_4_roll_slope_30",
+      "mean_abs_shap": 2.4901278018951416,
+      "sensor": "sensor_4",
+      "family": "rolling_slope"
+    },
+    {
+      "feature": "sensor_9_roll_mean_5",
+      "mean_abs_shap": 1.9413305521011353,
+      "sensor": "sensor_9",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_14_roll_slope_30",
+      "mean_abs_shap": 1.8971805572509766,
+      "sensor": "sensor_14",
+      "family": "rolling_slope"
+    },
+    {
+      "feature": "sensor_13_roll_mean_30",
+      "mean_abs_shap": 1.641937494277954,
+      "sensor": "sensor_13",
+      "family": "rolling_mean"
+    }
+  ],
+  "top_10_classification_features": [
+    {
+      "feature": "sensor_4_roll_mean_10",
+      "mean_abs_shap": 1.1853822469711304,
+      "sensor": "sensor_4",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_17_roll_mean_10",
+      "mean_abs_shap": 0.7264102101325989,
+      "sensor": "sensor_17",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_11_roll_slope_30",
+      "mean_abs_shap": 0.7097150683403015,
+      "sensor": "sensor_11",
+      "family": "rolling_slope"
+    },
+    {
+      "feature": "sensor_2_roll_mean_10",
+      "mean_abs_shap": 0.6994102001190186,
+      "sensor": "sensor_2",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_3_roll_mean_10",
+      "mean_abs_shap": 0.5579916834831238,
+      "sensor": "sensor_3",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_4_roll_slope_30",
+      "mean_abs_shap": 0.37232911586761475,
+      "sensor": "sensor_4",
+      "family": "rolling_slope"
+    },
+    {
+      "feature": "sensor_15_roll_slope_30",
+      "mean_abs_shap": 0.36440911889076233,
+      "sensor": "sensor_15",
+      "family": "rolling_slope"
+    },
+    {
+      "feature": "sensor_7_roll_mean_10",
+      "mean_abs_shap": 0.1918051391839981,
+      "sensor": "sensor_7",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_21_roll_mean_10",
+      "mean_abs_shap": 0.16706483066082,
+      "sensor": "sensor_21",
+      "family": "rolling_mean"
+    },
+    {
+      "feature": "sensor_14_roll_slope_30",
+      "mean_abs_shap": 0.16291023790836334,
+      "sensor": "sensor_14",
+      "family": "rolling_slope"
+    }
+  ],
+  "regression_family_contributions": [
+    {
+      "family": "rolling_mean",
+      "mean_abs_shap": 31.231441542506218
+    },
+    {
+      "family": "rolling_slope",
+      "mean_abs_shap": 21.292173385620117
+    },
+    {
+      "family": "rolling_std",
+      "mean_abs_shap": 2.638365425169468
+    },
+    {
+      "family": "lag",
+      "mean_abs_shap": 0.023653371259570122
+    }
+  ],
+  "classification_family_contributions": [
+    {
+      "family": "rolling_mean",
+      "mean_abs_shap": 3.8528289310634136
+    },
+    {
+      "family": "rolling_slope",
+      "mean_abs_shap": 2.4369665440171957
+    },
+    {
+      "family": "rolling_std",
+      "mean_abs_shap": 0.4864674999844283
+    }
+  ]
+}

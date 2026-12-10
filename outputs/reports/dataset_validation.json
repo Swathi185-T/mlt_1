@@ -1,0 +1,54 @@
+{
+  "download": {
+    "original_source": "https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan",
+    "download_url": "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData",
+    "downloaded_file_urls": [
+      "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData/train_FD002.txt",
+      "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData/test_FD002.txt",
+      "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData/RUL_FD002.txt"
+    ],
+    "source_type": "verified_public_mirror_fallback",
+    "note": "Official NASA archive was inaccessible; fetched unmodified raw FD002 files from verified mirror.",
+    "downloaded_at_utc": "2026-12-10T09:19:57.240999+00:00",
+    "files": [
+      "train_FD002.txt",
+      "test_FD002.txt",
+      "RUL_FD002.txt"
+    ]
+  },
+  "validation": {
+    "columns_match": true,
+    "num_columns": 26,
+    "train_rows": 53759,
+    "test_rows": 33991,
+    "train_engines": 260,
+    "expected_train_engines": 260,
+    "test_engines": 259,
+    "expected_test_engines": 259,
+    "rul_rows": 259,
+    "rul_min": 6,
+    "rul_max": 194,
+    "train_missing_values": 0,
+    "test_missing_values": 0,
+    "rul_missing_values": 0,
+    "train_duplicate_rows": 0,
+    "test_duplicate_rows": 0,
+    "train_cycle_check": {
+      "split": "train",
+      "non_monotonic_units": [],
+      "non_one_based_units": [],
+      "non_contiguous_units": [],
+      "cycles_valid": true
+    },
+    "test_cycle_check": {
+      "split": "test",
+      "non_monotonic_units": [],
+      "non_one_based_units": [],
+      "non_contiguous_units": [],
+      "cycles_valid": true
+    },
+    "distinct_rounded_operating_regimes": 6,
+    "expected_operating_conditions": 6,
+    "all_checks_passed": true
+  }
+}

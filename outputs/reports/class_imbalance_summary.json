@@ -1,0 +1,8 @@
+{
+  "total_samples": 53759,
+  "positive_failure_within_30": 8060,
+  "negative_non_failure": 45699,
+  "positive_ratio": 0.14992838408452538,
+  "negative_to_positive_ratio": 5.66985111662531,
+  "per_engine_positive_cycles_mean": 31.0
+}

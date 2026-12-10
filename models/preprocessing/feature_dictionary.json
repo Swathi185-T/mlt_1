@@ -1,0 +1,1913 @@
+[
+  {
+    "feature": "sensor_2",
+    "sensor": "sensor_2",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_2"
+  },
+  {
+    "feature": "sensor_3",
+    "sensor": "sensor_3",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_3"
+  },
+  {
+    "feature": "sensor_4",
+    "sensor": "sensor_4",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_4"
+  },
+  {
+    "feature": "sensor_6",
+    "sensor": "sensor_6",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_6"
+  },
+  {
+    "feature": "sensor_7",
+    "sensor": "sensor_7",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_7"
+  },
+  {
+    "feature": "sensor_8",
+    "sensor": "sensor_8",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_8"
+  },
+  {
+    "feature": "sensor_9",
+    "sensor": "sensor_9",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_9"
+  },
+  {
+    "feature": "sensor_10",
+    "sensor": "sensor_10",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_10"
+  },
+  {
+    "feature": "sensor_11",
+    "sensor": "sensor_11",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_11"
+  },
+  {
+    "feature": "sensor_12",
+    "sensor": "sensor_12",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_12"
+  },
+  {
+    "feature": "sensor_13",
+    "sensor": "sensor_13",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_13"
+  },
+  {
+    "feature": "sensor_14",
+    "sensor": "sensor_14",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_14"
+  },
+  {
+    "feature": "sensor_15",
+    "sensor": "sensor_15",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_15"
+  },
+  {
+    "feature": "sensor_16",
+    "sensor": "sensor_16",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_16"
+  },
+  {
+    "feature": "sensor_17",
+    "sensor": "sensor_17",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_17"
+  },
+  {
+    "feature": "sensor_20",
+    "sensor": "sensor_20",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_20"
+  },
+  {
+    "feature": "sensor_21",
+    "sensor": "sensor_21",
+    "family": "raw_sensor",
+    "window": "1",
+    "description": "Operating-condition-normalized sensor_21"
+  },
+  {
+    "feature": "operating_condition",
+    "sensor": "settings",
+    "family": "operating_condition",
+    "window": "1",
+    "description": "Identified operating condition regime ID"
+  },
+  {
+    "feature": "sensor_2_roll_mean_5",
+    "sensor": "sensor_2",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_mean_5",
+    "sensor": "sensor_3",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_mean_5",
+    "sensor": "sensor_4",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_mean_5",
+    "sensor": "sensor_6",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_mean_5",
+    "sensor": "sensor_7",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_mean_5",
+    "sensor": "sensor_8",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_mean_5",
+    "sensor": "sensor_9",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_mean_5",
+    "sensor": "sensor_10",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_mean_5",
+    "sensor": "sensor_11",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_mean_5",
+    "sensor": "sensor_12",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_mean_5",
+    "sensor": "sensor_13",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_mean_5",
+    "sensor": "sensor_14",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_mean_5",
+    "sensor": "sensor_15",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_mean_5",
+    "sensor": "sensor_16",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_mean_5",
+    "sensor": "sensor_17",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_mean_5",
+    "sensor": "sensor_20",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_mean_5",
+    "sensor": "sensor_21",
+    "family": "rolling_mean",
+    "window": "5",
+    "description": "Causal 5-cycle rolling mean of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_std_5",
+    "sensor": "sensor_2",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_std_5",
+    "sensor": "sensor_3",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_std_5",
+    "sensor": "sensor_4",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_std_5",
+    "sensor": "sensor_6",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_std_5",
+    "sensor": "sensor_7",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_std_5",
+    "sensor": "sensor_8",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_std_5",
+    "sensor": "sensor_9",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_std_5",
+    "sensor": "sensor_10",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_std_5",
+    "sensor": "sensor_11",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_std_5",
+    "sensor": "sensor_12",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_std_5",
+    "sensor": "sensor_13",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_std_5",
+    "sensor": "sensor_14",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_std_5",
+    "sensor": "sensor_15",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_std_5",
+    "sensor": "sensor_16",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_std_5",
+    "sensor": "sensor_17",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_std_5",
+    "sensor": "sensor_20",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_std_5",
+    "sensor": "sensor_21",
+    "family": "rolling_std",
+    "window": "5",
+    "description": "Causal 5-cycle rolling std of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_mean_10",
+    "sensor": "sensor_2",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_mean_10",
+    "sensor": "sensor_3",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_mean_10",
+    "sensor": "sensor_4",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_mean_10",
+    "sensor": "sensor_6",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_mean_10",
+    "sensor": "sensor_7",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_mean_10",
+    "sensor": "sensor_8",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_mean_10",
+    "sensor": "sensor_9",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_mean_10",
+    "sensor": "sensor_10",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_mean_10",
+    "sensor": "sensor_11",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_mean_10",
+    "sensor": "sensor_12",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_mean_10",
+    "sensor": "sensor_13",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_mean_10",
+    "sensor": "sensor_14",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_mean_10",
+    "sensor": "sensor_15",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_mean_10",
+    "sensor": "sensor_16",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_mean_10",
+    "sensor": "sensor_17",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_mean_10",
+    "sensor": "sensor_20",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_mean_10",
+    "sensor": "sensor_21",
+    "family": "rolling_mean",
+    "window": "10",
+    "description": "Causal 10-cycle rolling mean of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_std_10",
+    "sensor": "sensor_2",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_std_10",
+    "sensor": "sensor_3",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_std_10",
+    "sensor": "sensor_4",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_std_10",
+    "sensor": "sensor_6",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_std_10",
+    "sensor": "sensor_7",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_std_10",
+    "sensor": "sensor_8",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_std_10",
+    "sensor": "sensor_9",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_std_10",
+    "sensor": "sensor_10",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_std_10",
+    "sensor": "sensor_11",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_std_10",
+    "sensor": "sensor_12",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_std_10",
+    "sensor": "sensor_13",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_std_10",
+    "sensor": "sensor_14",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_std_10",
+    "sensor": "sensor_15",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_std_10",
+    "sensor": "sensor_16",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_std_10",
+    "sensor": "sensor_17",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_std_10",
+    "sensor": "sensor_20",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_std_10",
+    "sensor": "sensor_21",
+    "family": "rolling_std",
+    "window": "10",
+    "description": "Causal 10-cycle rolling std of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_mean_30",
+    "sensor": "sensor_2",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_mean_30",
+    "sensor": "sensor_3",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_mean_30",
+    "sensor": "sensor_4",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_mean_30",
+    "sensor": "sensor_6",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_mean_30",
+    "sensor": "sensor_7",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_mean_30",
+    "sensor": "sensor_8",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_mean_30",
+    "sensor": "sensor_9",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_mean_30",
+    "sensor": "sensor_10",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_mean_30",
+    "sensor": "sensor_11",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_mean_30",
+    "sensor": "sensor_12",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_mean_30",
+    "sensor": "sensor_13",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_mean_30",
+    "sensor": "sensor_14",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_mean_30",
+    "sensor": "sensor_15",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_mean_30",
+    "sensor": "sensor_16",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_mean_30",
+    "sensor": "sensor_17",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_mean_30",
+    "sensor": "sensor_20",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_mean_30",
+    "sensor": "sensor_21",
+    "family": "rolling_mean",
+    "window": "30",
+    "description": "Causal 30-cycle rolling mean of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_std_30",
+    "sensor": "sensor_2",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_std_30",
+    "sensor": "sensor_3",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_std_30",
+    "sensor": "sensor_4",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_std_30",
+    "sensor": "sensor_6",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_std_30",
+    "sensor": "sensor_7",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_std_30",
+    "sensor": "sensor_8",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_std_30",
+    "sensor": "sensor_9",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_std_30",
+    "sensor": "sensor_10",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_std_30",
+    "sensor": "sensor_11",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_std_30",
+    "sensor": "sensor_12",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_std_30",
+    "sensor": "sensor_13",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_std_30",
+    "sensor": "sensor_14",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_std_30",
+    "sensor": "sensor_15",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_std_30",
+    "sensor": "sensor_16",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_std_30",
+    "sensor": "sensor_17",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_std_30",
+    "sensor": "sensor_20",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_std_30",
+    "sensor": "sensor_21",
+    "family": "rolling_std",
+    "window": "30",
+    "description": "Causal 30-cycle rolling std of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_slope_5",
+    "sensor": "sensor_2",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_slope_5",
+    "sensor": "sensor_3",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_slope_5",
+    "sensor": "sensor_4",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_slope_5",
+    "sensor": "sensor_6",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_slope_5",
+    "sensor": "sensor_7",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_slope_5",
+    "sensor": "sensor_8",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_slope_5",
+    "sensor": "sensor_9",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_slope_5",
+    "sensor": "sensor_10",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_slope_5",
+    "sensor": "sensor_11",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_slope_5",
+    "sensor": "sensor_12",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_slope_5",
+    "sensor": "sensor_13",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_slope_5",
+    "sensor": "sensor_14",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_slope_5",
+    "sensor": "sensor_15",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_slope_5",
+    "sensor": "sensor_16",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_slope_5",
+    "sensor": "sensor_17",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_slope_5",
+    "sensor": "sensor_20",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_slope_5",
+    "sensor": "sensor_21",
+    "family": "rolling_slope",
+    "window": "5",
+    "description": "Causal 5-cycle OLS slope of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_slope_10",
+    "sensor": "sensor_2",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_slope_10",
+    "sensor": "sensor_3",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_slope_10",
+    "sensor": "sensor_4",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_slope_10",
+    "sensor": "sensor_6",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_slope_10",
+    "sensor": "sensor_7",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_slope_10",
+    "sensor": "sensor_8",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_slope_10",
+    "sensor": "sensor_9",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_slope_10",
+    "sensor": "sensor_10",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_slope_10",
+    "sensor": "sensor_11",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_slope_10",
+    "sensor": "sensor_12",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_slope_10",
+    "sensor": "sensor_13",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_slope_10",
+    "sensor": "sensor_14",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_slope_10",
+    "sensor": "sensor_15",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_slope_10",
+    "sensor": "sensor_16",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_slope_10",
+    "sensor": "sensor_17",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_slope_10",
+    "sensor": "sensor_20",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_slope_10",
+    "sensor": "sensor_21",
+    "family": "rolling_slope",
+    "window": "10",
+    "description": "Causal 10-cycle OLS slope of sensor_21"
+  },
+  {
+    "feature": "sensor_2_roll_slope_30",
+    "sensor": "sensor_2",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_2"
+  },
+  {
+    "feature": "sensor_3_roll_slope_30",
+    "sensor": "sensor_3",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_3"
+  },
+  {
+    "feature": "sensor_4_roll_slope_30",
+    "sensor": "sensor_4",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_4"
+  },
+  {
+    "feature": "sensor_6_roll_slope_30",
+    "sensor": "sensor_6",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_6"
+  },
+  {
+    "feature": "sensor_7_roll_slope_30",
+    "sensor": "sensor_7",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_7"
+  },
+  {
+    "feature": "sensor_8_roll_slope_30",
+    "sensor": "sensor_8",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_8"
+  },
+  {
+    "feature": "sensor_9_roll_slope_30",
+    "sensor": "sensor_9",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_9"
+  },
+  {
+    "feature": "sensor_10_roll_slope_30",
+    "sensor": "sensor_10",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_10"
+  },
+  {
+    "feature": "sensor_11_roll_slope_30",
+    "sensor": "sensor_11",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_11"
+  },
+  {
+    "feature": "sensor_12_roll_slope_30",
+    "sensor": "sensor_12",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_12"
+  },
+  {
+    "feature": "sensor_13_roll_slope_30",
+    "sensor": "sensor_13",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_13"
+  },
+  {
+    "feature": "sensor_14_roll_slope_30",
+    "sensor": "sensor_14",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_14"
+  },
+  {
+    "feature": "sensor_15_roll_slope_30",
+    "sensor": "sensor_15",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_15"
+  },
+  {
+    "feature": "sensor_16_roll_slope_30",
+    "sensor": "sensor_16",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_16"
+  },
+  {
+    "feature": "sensor_17_roll_slope_30",
+    "sensor": "sensor_17",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_17"
+  },
+  {
+    "feature": "sensor_20_roll_slope_30",
+    "sensor": "sensor_20",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_20"
+  },
+  {
+    "feature": "sensor_21_roll_slope_30",
+    "sensor": "sensor_21",
+    "family": "rolling_slope",
+    "window": "30",
+    "description": "Causal 30-cycle OLS slope of sensor_21"
+  },
+  {
+    "feature": "sensor_2_lag_1",
+    "sensor": "sensor_2",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_2"
+  },
+  {
+    "feature": "sensor_3_lag_1",
+    "sensor": "sensor_3",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_3"
+  },
+  {
+    "feature": "sensor_4_lag_1",
+    "sensor": "sensor_4",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_4"
+  },
+  {
+    "feature": "sensor_6_lag_1",
+    "sensor": "sensor_6",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_6"
+  },
+  {
+    "feature": "sensor_7_lag_1",
+    "sensor": "sensor_7",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_7"
+  },
+  {
+    "feature": "sensor_8_lag_1",
+    "sensor": "sensor_8",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_8"
+  },
+  {
+    "feature": "sensor_9_lag_1",
+    "sensor": "sensor_9",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_9"
+  },
+  {
+    "feature": "sensor_10_lag_1",
+    "sensor": "sensor_10",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_10"
+  },
+  {
+    "feature": "sensor_11_lag_1",
+    "sensor": "sensor_11",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_11"
+  },
+  {
+    "feature": "sensor_12_lag_1",
+    "sensor": "sensor_12",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_12"
+  },
+  {
+    "feature": "sensor_13_lag_1",
+    "sensor": "sensor_13",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_13"
+  },
+  {
+    "feature": "sensor_14_lag_1",
+    "sensor": "sensor_14",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_14"
+  },
+  {
+    "feature": "sensor_15_lag_1",
+    "sensor": "sensor_15",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_15"
+  },
+  {
+    "feature": "sensor_16_lag_1",
+    "sensor": "sensor_16",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_16"
+  },
+  {
+    "feature": "sensor_17_lag_1",
+    "sensor": "sensor_17",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_17"
+  },
+  {
+    "feature": "sensor_20_lag_1",
+    "sensor": "sensor_20",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_20"
+  },
+  {
+    "feature": "sensor_21_lag_1",
+    "sensor": "sensor_21",
+    "family": "lag",
+    "window": "1",
+    "description": "Causal lag-1 reading of sensor_21"
+  },
+  {
+    "feature": "sensor_2_lag_2",
+    "sensor": "sensor_2",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_2"
+  },
+  {
+    "feature": "sensor_3_lag_2",
+    "sensor": "sensor_3",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_3"
+  },
+  {
+    "feature": "sensor_4_lag_2",
+    "sensor": "sensor_4",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_4"
+  },
+  {
+    "feature": "sensor_6_lag_2",
+    "sensor": "sensor_6",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_6"
+  },
+  {
+    "feature": "sensor_7_lag_2",
+    "sensor": "sensor_7",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_7"
+  },
+  {
+    "feature": "sensor_8_lag_2",
+    "sensor": "sensor_8",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_8"
+  },
+  {
+    "feature": "sensor_9_lag_2",
+    "sensor": "sensor_9",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_9"
+  },
+  {
+    "feature": "sensor_10_lag_2",
+    "sensor": "sensor_10",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_10"
+  },
+  {
+    "feature": "sensor_11_lag_2",
+    "sensor": "sensor_11",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_11"
+  },
+  {
+    "feature": "sensor_12_lag_2",
+    "sensor": "sensor_12",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_12"
+  },
+  {
+    "feature": "sensor_13_lag_2",
+    "sensor": "sensor_13",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_13"
+  },
+  {
+    "feature": "sensor_14_lag_2",
+    "sensor": "sensor_14",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_14"
+  },
+  {
+    "feature": "sensor_15_lag_2",
+    "sensor": "sensor_15",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_15"
+  },
+  {
+    "feature": "sensor_16_lag_2",
+    "sensor": "sensor_16",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_16"
+  },
+  {
+    "feature": "sensor_17_lag_2",
+    "sensor": "sensor_17",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_17"
+  },
+  {
+    "feature": "sensor_20_lag_2",
+    "sensor": "sensor_20",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_20"
+  },
+  {
+    "feature": "sensor_21_lag_2",
+    "sensor": "sensor_21",
+    "family": "lag",
+    "window": "2",
+    "description": "Causal lag-2 reading of sensor_21"
+  },
+  {
+    "feature": "sensor_2_lag_3",
+    "sensor": "sensor_2",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_2"
+  },
+  {
+    "feature": "sensor_3_lag_3",
+    "sensor": "sensor_3",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_3"
+  },
+  {
+    "feature": "sensor_4_lag_3",
+    "sensor": "sensor_4",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_4"
+  },
+  {
+    "feature": "sensor_6_lag_3",
+    "sensor": "sensor_6",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_6"
+  },
+  {
+    "feature": "sensor_7_lag_3",
+    "sensor": "sensor_7",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_7"
+  },
+  {
+    "feature": "sensor_8_lag_3",
+    "sensor": "sensor_8",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_8"
+  },
+  {
+    "feature": "sensor_9_lag_3",
+    "sensor": "sensor_9",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_9"
+  },
+  {
+    "feature": "sensor_10_lag_3",
+    "sensor": "sensor_10",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_10"
+  },
+  {
+    "feature": "sensor_11_lag_3",
+    "sensor": "sensor_11",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_11"
+  },
+  {
+    "feature": "sensor_12_lag_3",
+    "sensor": "sensor_12",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_12"
+  },
+  {
+    "feature": "sensor_13_lag_3",
+    "sensor": "sensor_13",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_13"
+  },
+  {
+    "feature": "sensor_14_lag_3",
+    "sensor": "sensor_14",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_14"
+  },
+  {
+    "feature": "sensor_15_lag_3",
+    "sensor": "sensor_15",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_15"
+  },
+  {
+    "feature": "sensor_16_lag_3",
+    "sensor": "sensor_16",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_16"
+  },
+  {
+    "feature": "sensor_17_lag_3",
+    "sensor": "sensor_17",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_17"
+  },
+  {
+    "feature": "sensor_20_lag_3",
+    "sensor": "sensor_20",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_20"
+  },
+  {
+    "feature": "sensor_21_lag_3",
+    "sensor": "sensor_21",
+    "family": "lag",
+    "window": "3",
+    "description": "Causal lag-3 reading of sensor_21"
+  },
+  {
+    "feature": "sensor_2_lag_5",
+    "sensor": "sensor_2",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_2"
+  },
+  {
+    "feature": "sensor_3_lag_5",
+    "sensor": "sensor_3",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_3"
+  },
+  {
+    "feature": "sensor_4_lag_5",
+    "sensor": "sensor_4",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_4"
+  },
+  {
+    "feature": "sensor_6_lag_5",
+    "sensor": "sensor_6",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_6"
+  },
+  {
+    "feature": "sensor_7_lag_5",
+    "sensor": "sensor_7",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_7"
+  },
+  {
+    "feature": "sensor_8_lag_5",
+    "sensor": "sensor_8",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_8"
+  },
+  {
+    "feature": "sensor_9_lag_5",
+    "sensor": "sensor_9",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_9"
+  },
+  {
+    "feature": "sensor_10_lag_5",
+    "sensor": "sensor_10",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_10"
+  },
+  {
+    "feature": "sensor_11_lag_5",
+    "sensor": "sensor_11",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_11"
+  },
+  {
+    "feature": "sensor_12_lag_5",
+    "sensor": "sensor_12",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_12"
+  },
+  {
+    "feature": "sensor_13_lag_5",
+    "sensor": "sensor_13",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_13"
+  },
+  {
+    "feature": "sensor_14_lag_5",
+    "sensor": "sensor_14",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_14"
+  },
+  {
+    "feature": "sensor_15_lag_5",
+    "sensor": "sensor_15",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_15"
+  },
+  {
+    "feature": "sensor_16_lag_5",
+    "sensor": "sensor_16",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_16"
+  },
+  {
+    "feature": "sensor_17_lag_5",
+    "sensor": "sensor_17",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_17"
+  },
+  {
+    "feature": "sensor_20_lag_5",
+    "sensor": "sensor_20",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_20"
+  },
+  {
+    "feature": "sensor_21_lag_5",
+    "sensor": "sensor_21",
+    "family": "lag",
+    "window": "5",
+    "description": "Causal lag-5 reading of sensor_21"
+  },
+  {
+    "feature": "sensor_2_delta_1",
+    "sensor": "sensor_2",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_2 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_3_delta_1",
+    "sensor": "sensor_3",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_3 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_4_delta_1",
+    "sensor": "sensor_4",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_4 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_6_delta_1",
+    "sensor": "sensor_6",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_6 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_7_delta_1",
+    "sensor": "sensor_7",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_7 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_8_delta_1",
+    "sensor": "sensor_8",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_8 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_9_delta_1",
+    "sensor": "sensor_9",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_9 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_10_delta_1",
+    "sensor": "sensor_10",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_10 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_11_delta_1",
+    "sensor": "sensor_11",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_11 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_12_delta_1",
+    "sensor": "sensor_12",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_12 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_13_delta_1",
+    "sensor": "sensor_13",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_13 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_14_delta_1",
+    "sensor": "sensor_14",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_14 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_15_delta_1",
+    "sensor": "sensor_15",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_15 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_16_delta_1",
+    "sensor": "sensor_16",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_16 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_17_delta_1",
+    "sensor": "sensor_17",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_17 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_20_delta_1",
+    "sensor": "sensor_20",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_20 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_21_delta_1",
+    "sensor": "sensor_21",
+    "family": "delta",
+    "window": "1",
+    "description": "Change in sensor_21 relative to 1 cycles earlier"
+  },
+  {
+    "feature": "sensor_2_delta_5",
+    "sensor": "sensor_2",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_2 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_3_delta_5",
+    "sensor": "sensor_3",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_3 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_4_delta_5",
+    "sensor": "sensor_4",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_4 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_6_delta_5",
+    "sensor": "sensor_6",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_6 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_7_delta_5",
+    "sensor": "sensor_7",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_7 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_8_delta_5",
+    "sensor": "sensor_8",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_8 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_9_delta_5",
+    "sensor": "sensor_9",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_9 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_10_delta_5",
+    "sensor": "sensor_10",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_10 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_11_delta_5",
+    "sensor": "sensor_11",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_11 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_12_delta_5",
+    "sensor": "sensor_12",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_12 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_13_delta_5",
+    "sensor": "sensor_13",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_13 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_14_delta_5",
+    "sensor": "sensor_14",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_14 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_15_delta_5",
+    "sensor": "sensor_15",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_15 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_16_delta_5",
+    "sensor": "sensor_16",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_16 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_17_delta_5",
+    "sensor": "sensor_17",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_17 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_20_delta_5",
+    "sensor": "sensor_20",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_20 relative to 5 cycles earlier"
+  },
+  {
+    "feature": "sensor_21_delta_5",
+    "sensor": "sensor_21",
+    "family": "delta",
+    "window": "5",
+    "description": "Change in sensor_21 relative to 5 cycles earlier"
+  }
+]

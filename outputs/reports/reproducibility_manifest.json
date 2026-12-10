@@ -1,0 +1,528 @@
+{
+  "generated_at_utc": "2026-12-10T13:47:39.121884+00:00",
+  "python_version": "3.14.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "package_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "shap": "0.54.1",
+    "optuna": "5.1.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "plotly": "7.2.0",
+    "streamlit": "1.68.0",
+    "PyYAML": "6.0.4",
+    "joblib": "1.6.0",
+    "pytest": "9.2.0"
+  },
+  "config": {
+    "main": {
+      "project": {
+        "full_title": "Explainable Remaining Useful Life Estimation and Failure Prediction of Turbofan Engines using Ensemble Learning on Multivariate Sensor Data",
+        "short_title": "Explainable Ensemble Learning for Remaining Useful Life Prediction of Turbofan Engines using NASA C-MAPSS",
+        "dataset_id": "FD002",
+        "random_seed": 42
+      },
+      "paths": {
+        "data_raw": "data/raw",
+        "data_interim": "data/interim",
+        "data_processed": "data/processed",
+        "models_dir": "models",
+        "outputs_dir": "outputs",
+        "reports_dir": "outputs/reports",
+        "tables_dir": "outputs/tables",
+        "predictions_dir": "outputs/predictions",
+        "figures_dir": "outputs/figures"
+      },
+      "dataset": {
+        "name": "NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set",
+        "subset": "FD002",
+        "official_page": "https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan",
+        "data_gov_page": "https://catalog.data.gov/dataset/cmapss-jet-engine-simulated-data",
+        "archive_urls": [
+          "https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip",
+          "https://data.nasa.gov/api/views/ff5v-kuh6/files/223a0b6c-90d8-4a8e-a63e-631e3953d2e8?download=true&filename=CMAPSSData.zip"
+        ],
+        "fallback_mirror_urls": [
+          "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData",
+          "https://raw.githubusercontent.com/biswajitsahoo1111/rul_codes_open/master/CMAPSSData"
+        ],
+        "required_files": {
+          "train": "train_FD002.txt",
+          "test": "test_FD002.txt",
+          "rul": "RUL_FD002.txt"
+        },
+        "expected": {
+          "train_engines": 260,
+          "test_engines": 259,
+          "operating_conditions": 6,
+          "num_columns": 26,
+          "num_settings": 3,
+          "num_sensors": 21
+        },
+        "columns": {
+          "id_col": "unit_id",
+          "cycle_col": "cycle",
+          "settings": [
+            "setting_1",
+            "setting_2",
+            "setting_3"
+          ],
+          "sensors": [
+            "sensor_1",
+            "sensor_2",
+            "sensor_3",
+            "sensor_4",
+            "sensor_5",
+            "sensor_6",
+            "sensor_7",
+            "sensor_8",
+            "sensor_9",
+            "sensor_10",
+            "sensor_11",
+            "sensor_12",
+            "sensor_13",
+            "sensor_14",
+            "sensor_15",
+            "sensor_16",
+            "sensor_17",
+            "sensor_18",
+            "sensor_19",
+            "sensor_20",
+            "sensor_21"
+          ]
+        }
+      },
+      "rul": {
+        "cap": 125,
+        "failure_horizon_cycles": 30,
+        "health_status": {
+          "healthy_gt": 80,
+          "warning_min": 30,
+          "warning_max": 80,
+          "critical_lt": 30
+        }
+      },
+      "validation": {
+        "n_splits": 5,
+        "group_col": "unit_id"
+      }
+    },
+    "features": {
+      "preprocessing": {
+        "constant_std_threshold": 1e-06,
+        "near_constant_std_threshold": 0.001,
+        "near_constant_unique_count": 2,
+        "operating_conditions": {
+          "expected_count": 6,
+          "rounding_decimals": {
+            "setting_1": 0,
+            "setting_2": 2,
+            "setting_3": 0
+          },
+          "min_regime_samples": 50
+        },
+        "scaler": "standard",
+        "candidate_scalers": [
+          "standard",
+          "minmax"
+        ]
+      },
+      "feature_engineering": {
+        "rolling_windows": [
+          5,
+          10,
+          30
+        ],
+        "lag_steps": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "delta_steps": [
+          1,
+          5
+        ],
+        "include_rolling_mean": true,
+        "include_rolling_std": true,
+        "include_rolling_slope": true,
+        "include_lags": true,
+        "include_deltas": true,
+        "include_cycle_feature": false
+      },
+      "feature_selection": {
+        "correlation_threshold": 0.95,
+        "mi_top_k": 45,
+        "rfe_n_features": 35,
+        "rfe_step": 25,
+        "pca_variance_ratio": 0.95,
+        "final_method": "rfe_after_corr"
+      }
+    },
+    "models": {
+      "training": {
+        "random_seed": 42,
+        "n_jobs": 4,
+        "tune_hyperparameters": true,
+        "reuse_saved_tuning": true,
+        "tuning_cv_splits": 3,
+        "tuning_max_samples": 18000
+      },
+      "regression": {
+        "target": "RUL_capped",
+        "raw_target": "RUL",
+        "models": {
+          "ridge": {
+            "enabled": true,
+            "params": {
+              "alpha": 10.0
+            },
+            "param_grid": {
+              "alpha": [
+                0.1,
+                1.0,
+                10.0,
+                50.0,
+                100.0
+              ]
+            }
+          },
+          "svr": {
+            "enabled": true,
+            "max_train_samples": 6000,
+            "params": {
+              "C": 10.0,
+              "epsilon": 2.0,
+              "kernel": "rbf"
+            },
+            "param_grid": {
+              "C": [
+                1.0,
+                10.0
+              ],
+              "epsilon": [
+                1.0,
+                2.0
+              ]
+            }
+          },
+          "decision_tree": {
+            "enabled": true,
+            "params": {
+              "max_depth": 10,
+              "min_samples_leaf": 10
+            },
+            "param_grid": {
+              "max_depth": [
+                6,
+                10,
+                14
+              ],
+              "min_samples_leaf": [
+                10,
+                30
+              ]
+            }
+          },
+          "random_forest": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 150,
+              "max_depth": 14,
+              "min_samples_leaf": 5
+            },
+            "param_grid": {
+              "n_estimators": [
+                100
+              ],
+              "max_depth": [
+                10,
+                14
+              ],
+              "min_samples_leaf": [
+                5,
+                10
+              ]
+            }
+          },
+          "extra_trees": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 100,
+              "max_depth": 16,
+              "min_samples_leaf": 5
+            }
+          },
+          "xgboost": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 250,
+              "learning_rate": 0.05,
+              "max_depth": 5,
+              "subsample": 0.8,
+              "colsample_bytree": 0.8,
+              "reg_lambda": 1.0
+            },
+            "param_grid": {
+              "n_estimators": [
+                150,
+                250
+              ],
+              "learning_rate": [
+                0.05
+              ],
+              "max_depth": [
+                4,
+                6
+              ]
+            }
+          },
+          "lightgbm": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 250,
+              "learning_rate": 0.05,
+              "num_leaves": 31,
+              "subsample": 0.8,
+              "colsample_bytree": 0.8,
+              "reg_lambda": 1.0
+            },
+            "param_grid": {
+              "n_estimators": [
+                150,
+                250
+              ],
+              "learning_rate": [
+                0.05
+              ],
+              "num_leaves": [
+                20,
+                31
+              ]
+            }
+          }
+        },
+        "stacking": {
+          "enabled": true,
+          "base_models": [
+            "ridge",
+            "random_forest",
+            "xgboost",
+            "lightgbm"
+          ],
+          "meta_learner": "ridge",
+          "meta_params": {
+            "alpha": 10.0
+          },
+          "cv_splits": 3
+        }
+      },
+      "classification": {
+        "target": "failure_within_30_cycles",
+        "default_threshold": 0.5,
+        "threshold_grid": {
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.05
+        },
+        "threshold_objective": "f2_and_recall_balance",
+        "min_target_recall": 0.85,
+        "models": {
+          "logistic_regression": {
+            "enabled": true,
+            "params": {
+              "C": 1.0,
+              "class_weight": "balanced",
+              "max_iter": 1000
+            },
+            "param_grid": {
+              "C": [
+                0.1,
+                1.0,
+                10.0
+              ]
+            }
+          },
+          "svc": {
+            "enabled": true,
+            "max_train_samples": 6000,
+            "params": {
+              "C": 1.0,
+              "kernel": "rbf",
+              "class_weight": "balanced",
+              "probability": true
+            },
+            "param_grid": {
+              "C": [
+                0.5,
+                1.0,
+                5.0
+              ]
+            }
+          },
+          "decision_tree": {
+            "enabled": true,
+            "params": {
+              "max_depth": 8,
+              "min_samples_leaf": 15,
+              "class_weight": "balanced"
+            },
+            "param_grid": {
+              "max_depth": [
+                5,
+                8,
+                12
+              ],
+              "min_samples_leaf": [
+                10,
+                20
+              ]
+            }
+          },
+          "random_forest": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 150,
+              "max_depth": 12,
+              "min_samples_leaf": 5,
+              "class_weight": "balanced"
+            },
+            "param_grid": {
+              "n_estimators": [
+                100
+              ],
+              "max_depth": [
+                10,
+                14
+              ],
+              "min_samples_leaf": [
+                5,
+                10
+              ]
+            }
+          },
+          "extra_trees": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 100,
+              "max_depth": 14,
+              "min_samples_leaf": 5,
+              "class_weight": "balanced"
+            }
+          },
+          "xgboost": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 250,
+              "learning_rate": 0.05,
+              "max_depth": 5,
+              "subsample": 0.8,
+              "colsample_bytree": 0.8,
+              "use_scale_pos_weight": true
+            },
+            "param_grid": {
+              "n_estimators": [
+                150,
+                250
+              ],
+              "learning_rate": [
+                0.05
+              ],
+              "max_depth": [
+                4,
+                6
+              ]
+            }
+          },
+          "lightgbm": {
+            "enabled": true,
+            "params": {
+              "n_estimators": 250,
+              "learning_rate": 0.05,
+              "num_leaves": 31,
+              "subsample": 0.8,
+              "colsample_bytree": 0.8,
+              "class_weight": "balanced"
+            },
+            "param_grid": {
+              "n_estimators": [
+                150,
+                250
+              ],
+              "learning_rate": [
+                0.05
+              ],
+              "num_leaves": [
+                20,
+                31
+              ]
+            }
+          }
+        },
+        "stacking": {
+          "enabled": true,
+          "base_models": [
+            "logistic_regression",
+            "random_forest",
+            "xgboost",
+            "lightgbm"
+          ],
+          "meta_learner": "logistic_regression",
+          "meta_params": {
+            "C": 1.0,
+            "class_weight": "balanced",
+            "max_iter": 1000
+          },
+          "cv_splits": 3
+        }
+      },
+      "shap": {
+        "background_samples": 100,
+        "explain_samples": 300,
+        "top_features": 20
+      }
+    }
+  },
+  "extra": {
+    "training_manifest": {
+      "best_regression_model_cv": "stacking",
+      "best_classification_model_cv": "lightgbm",
+      "optimal_thresholds": {
+        "logistic_regression": 0.55,
+        "svc": 0.1,
+        "decision_tree": 0.3,
+        "random_forest": 0.5,
+        "extra_trees": 0.5,
+        "xgboost": 0.45,
+        "lightgbm": 0.2,
+        "stacking": 0.55
+      },
+      "best_classification_threshold": 0.2,
+      "regression_models_saved": [
+        "ridge",
+        "svr",
+        "decision_tree",
+        "random_forest",
+        "extra_trees",
+        "xgboost",
+        "lightgbm",
+        "stacking"
+      ],
+      "classification_models_saved": [
+        "logistic_regression",
+        "svc",
+        "decision_tree",
+        "random_forest",
+        "extra_trees",
+        "xgboost",
+        "lightgbm",
+        "stacking"
+      ]
+    }
+  }
+}

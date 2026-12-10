@@ -1,0 +1,35 @@
+{
+  "best_regression_model_cv": "stacking",
+  "best_classification_model_cv": "lightgbm",
+  "optimal_thresholds": {
+    "logistic_regression": 0.55,
+    "svc": 0.1,
+    "decision_tree": 0.3,
+    "random_forest": 0.5,
+    "extra_trees": 0.5,
+    "xgboost": 0.45,
+    "lightgbm": 0.2,
+    "stacking": 0.55
+  },
+  "best_classification_threshold": 0.2,
+  "regression_models_saved": [
+    "ridge",
+    "svr",
+    "decision_tree",
+    "random_forest",
+    "extra_trees",
+    "xgboost",
+    "lightgbm",
+    "stacking"
+  ],
+  "classification_models_saved": [
+    "logistic_regression",
+    "svc",
+    "decision_tree",
+    "random_forest",
+    "extra_trees",
+    "xgboost",
+    "lightgbm",
+    "stacking"
+  ]
+}

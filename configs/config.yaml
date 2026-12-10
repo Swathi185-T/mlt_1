@@ -1,0 +1,81 @@
+project:
+  full_title: "Explainable Remaining Useful Life Estimation and Failure Prediction of Turbofan Engines using Ensemble Learning on Multivariate Sensor Data"
+  short_title: "Explainable Ensemble Learning for Remaining Useful Life Prediction of Turbofan Engines using NASA C-MAPSS"
+  dataset_id: "FD002"
+  random_seed: 42
+
+paths:
+  data_raw: "data/raw"
+  data_interim: "data/interim"
+  data_processed: "data/processed"
+  models_dir: "models"
+  outputs_dir: "outputs"
+  reports_dir: "outputs/reports"
+  tables_dir: "outputs/tables"
+  predictions_dir: "outputs/predictions"
+  figures_dir: "outputs/figures"
+
+dataset:
+  name: "NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set"
+  subset: "FD002"
+  official_page: "https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan"
+  data_gov_page: "https://catalog.data.gov/dataset/cmapss-jet-engine-simulated-data"
+  archive_urls:
+    - "https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip"
+    - "https://data.nasa.gov/api/views/ff5v-kuh6/files/223a0b6c-90d8-4a8e-a63e-631e3953d2e8?download=true&filename=CMAPSSData.zip"
+  fallback_mirror_urls:
+    - "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData"
+    - "https://raw.githubusercontent.com/biswajitsahoo1111/rul_codes_open/master/CMAPSSData"
+  required_files:
+    train: "train_FD002.txt"
+    test: "test_FD002.txt"
+    rul: "RUL_FD002.txt"
+  expected:
+    train_engines: 260
+    test_engines: 259
+    operating_conditions: 6
+    num_columns: 26
+    num_settings: 3
+    num_sensors: 21
+  columns:
+    id_col: "unit_id"
+    cycle_col: "cycle"
+    settings:
+      - "setting_1"
+      - "setting_2"
+      - "setting_3"
+    sensors:
+      - "sensor_1"
+      - "sensor_2"
+      - "sensor_3"
+      - "sensor_4"
+      - "sensor_5"
+      - "sensor_6"
+      - "sensor_7"
+      - "sensor_8"
+      - "sensor_9"
+      - "sensor_10"
+      - "sensor_11"
+      - "sensor_12"
+      - "sensor_13"
+      - "sensor_14"
+      - "sensor_15"
+      - "sensor_16"
+      - "sensor_17"
+      - "sensor_18"
+      - "sensor_19"
+      - "sensor_20"
+      - "sensor_21"
+
+rul:
+  cap: 125
+  failure_horizon_cycles: 30
+  health_status:
+    healthy_gt: 80
+    warning_min: 30
+    warning_max: 80
+    critical_lt: 30
+
+validation:
+  n_splits: 5
+  group_col: "unit_id"

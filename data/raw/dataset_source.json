@@ -1,0 +1,17 @@
+{
+  "original_source": "https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan",
+  "download_url": "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData",
+  "downloaded_file_urls": [
+    "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData/train_FD002.txt",
+    "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData/test_FD002.txt",
+    "https://raw.githubusercontent.com/hankroark/Turbofan-Engine-Degradation/master/CMAPSSData/RUL_FD002.txt"
+  ],
+  "source_type": "verified_public_mirror_fallback",
+  "note": "Official NASA archive was inaccessible; fetched unmodified raw FD002 files from verified mirror.",
+  "downloaded_at_utc": "2026-12-10T09:19:57.240999+00:00",
+  "files": [
+    "train_FD002.txt",
+    "test_FD002.txt",
+    "RUL_FD002.txt"
+  ]
+}

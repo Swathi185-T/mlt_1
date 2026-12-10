@@ -1,0 +1,259 @@
+{
+  "scaler_type": "standard",
+  "retained_sensors": [
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_10",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_16",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "removed_sensors": [
+    "sensor_1",
+    "sensor_5",
+    "sensor_18",
+    "sensor_19"
+  ],
+  "sensor_diagnostics": {
+    "sensor_1": {
+      "global_std": 26.38970731075918,
+      "global_nunique": 6,
+      "within_regime_max_std": 0.0,
+      "retained": false,
+      "reason": "constant_within_every_operating_regime"
+    },
+    "sensor_2": {
+      "global_std": 37.289399020462405,
+      "global_nunique": 1590,
+      "within_regime_max_std": 0.49590491834356587,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_3": {
+      "global_std": 105.9463406139554,
+      "global_nunique": 12305,
+      "within_regime_max_std": 6.022352188710007,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_4": {
+      "global_std": 119.12342758532441,
+      "global_nunique": 15411,
+      "within_regime_max_std": 8.936757594747936,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_5": {
+      "global_std": 3.61383881855097,
+      "global_nunique": 6,
+      "within_regime_max_std": 0.0,
+      "retained": false,
+      "reason": "constant_within_every_operating_regime"
+    },
+    "sensor_6": {
+      "global_std": 5.431801597465489,
+      "global_nunique": 14,
+      "within_regime_max_std": 0.004929177869296533,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_7": {
+      "global_std": 146.0053061400599,
+      "global_nunique": 2067,
+      "within_regime_max_std": 0.8680058246720955,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_8": {
+      "global_std": 145.20981606834985,
+      "global_nunique": 897,
+      "within_regime_max_std": 0.29972837766447546,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_9": {
+      "global_std": 335.8120126761641,
+      "global_nunique": 22434,
+      "within_regime_max_std": 19.212587376153753,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_10": {
+      "global_std": 0.12746884775626657,
+      "global_nunique": 9,
+      "within_regime_max_std": 0.004188626743875051,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_11": {
+      "global_std": 3.2323720587863733,
+      "global_nunique": 681,
+      "within_regime_max_std": 0.2639376302302842,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_12": {
+      "global_std": 137.6595069498954,
+      "global_nunique": 1672,
+      "within_regime_max_std": 0.7346939520075237,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_13": {
+      "global_std": 128.06827104323716,
+      "global_nunique": 514,
+      "within_regime_max_std": 0.32331414824570776,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_14": {
+      "global_std": 84.83794969298572,
+      "global_nunique": 14905,
+      "within_regime_max_std": 16.54164753824484,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_15": {
+      "global_std": 0.7493354922324891,
+      "global_nunique": 8464,
+      "within_regime_max_std": 0.04321072220035409,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_16": {
+      "global_std": 0.004711473795965339,
+      "global_nunique": 2,
+      "within_regime_max_std": 0.00410314416469154,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_17": {
+      "global_std": 27.754515422961234,
+      "global_nunique": 53,
+      "within_regime_max_std": 1.52136521540284,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_18": {
+      "global_std": 145.32798014258134,
+      "global_nunique": 6,
+      "within_regime_max_std": 0.0,
+      "retained": false,
+      "reason": "constant_within_every_operating_regime"
+    },
+    "sensor_19": {
+      "global_std": 5.364066520346077,
+      "global_nunique": 2,
+      "within_regime_max_std": 0.0,
+      "retained": false,
+      "reason": "constant_within_every_operating_regime"
+    },
+    "sensor_20": {
+      "global_std": 9.869331200699564,
+      "global_nunique": 510,
+      "within_regime_max_std": 0.1775304338474647,
+      "retained": true,
+      "reason": "informative"
+    },
+    "sensor_21": {
+      "global_std": 5.921615208351726,
+      "global_nunique": 17837,
+      "within_regime_max_std": 0.10552547552193904,
+      "retained": true,
+      "reason": "informative"
+    }
+  },
+  "operating_regimes": [
+    {
+      "regime_id": 0,
+      "rounded_key": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "train_count": 8044,
+      "setting_1_mean": 0.0015045126802585777,
+      "setting_2_mean": 0.0004943436101442069,
+      "setting_3_mean": 100.0
+    },
+    {
+      "regime_id": 1,
+      "rounded_key": [
+        10.0,
+        0.25,
+        100.0
+      ],
+      "train_count": 8096,
+      "setting_1_mean": 10.002971269762847,
+      "setting_2_mean": 0.25049503458498024,
+      "setting_3_mean": 100.0
+    },
+    {
+      "regime_id": 2,
+      "rounded_key": [
+        20.0,
+        0.7,
+        100.0
+      ],
+      "train_count": 8122,
+      "setting_1_mean": 20.00299895345974,
+      "setting_2_mean": 0.7005151933021423,
+      "setting_3_mean": 100.0
+    },
+    {
+      "regime_id": 3,
+      "rounded_key": [
+        25.0,
+        0.62,
+        60.0
+      ],
+      "train_count": 8002,
+      "setting_1_mean": 25.003038027993004,
+      "setting_2_mean": 0.6205018745313671,
+      "setting_3_mean": 60.0
+    },
+    {
+      "regime_id": 4,
+      "rounded_key": [
+        35.0,
+        0.84,
+        100.0
+      ],
+      "train_count": 8037,
+      "setting_1_mean": 35.00304897349757,
+      "setting_2_mean": 0.8405005847953216,
+      "setting_3_mean": 100.0
+    },
+    {
+      "regime_id": 5,
+      "rounded_key": [
+        42.0,
+        0.84,
+        100.0
+      ],
+      "train_count": 13458,
+      "setting_1_mean": 42.002976333779166,
+      "setting_2_mean": 0.8404851835339574,
+      "setting_3_mean": 100.0
+    }
+  ],
+  "train_shape": [
+    53759,
+    26
+  ],
+  "test_shape": [
+    33991,
+    26
+  ]
+}

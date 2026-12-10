@@ -1,0 +1,88 @@
+{
+  "regression": {
+    "ridge": {
+      "alpha": 100.0
+    },
+    "svr": {
+      "C": 10.0,
+      "epsilon": 2.0,
+      "kernel": "rbf"
+    },
+    "decision_tree": {
+      "max_depth": 6,
+      "min_samples_leaf": 30
+    },
+    "random_forest": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 5
+    },
+    "extra_trees": {
+      "n_estimators": 100,
+      "max_depth": 16,
+      "min_samples_leaf": 5
+    },
+    "xgboost": {
+      "n_estimators": 250,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0
+    },
+    "lightgbm": {
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "num_leaves": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0
+    }
+  },
+  "classification": {
+    "logistic_regression": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 1000
+    },
+    "svc": {
+      "C": 5.0,
+      "kernel": "rbf",
+      "class_weight": "balanced",
+      "probability": true
+    },
+    "decision_tree": {
+      "max_depth": 8,
+      "min_samples_leaf": 20,
+      "class_weight": "balanced"
+    },
+    "random_forest": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 10,
+      "class_weight": "balanced"
+    },
+    "extra_trees": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 5,
+      "class_weight": "balanced"
+    },
+    "xgboost": {
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "use_scale_pos_weight": true
+    },
+    "lightgbm": {
+      "n_estimators": 250,
+      "learning_rate": 0.05,
+      "num_leaves": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "class_weight": "balanced"
+    }
+  }
+}
